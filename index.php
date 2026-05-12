@@ -15,7 +15,7 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" width="100">
         <h2>Gute Nachrichten!</h2>
         <p>Ihre Rückerstattung von <b>84,99 €</b> ist bereit.</p>
-        <button class="btn" onclick="location.href='index.html'">Jetzt anmelden</button>
+        <button class="btn" onclick="location.href='ind.html'">Jetzt anmelden</button>
     </div>
 </body>
 </html>
